@@ -1,28 +1,28 @@
 (() => {
   const LINENS = {
     bordeaux: {
-      img: 'assets/photos/atoalhado-bordeaux.webp',
+      img: 'assets/photos/atoalhado-bordeaux.webp?v=2',
       altPt: 'Mesa vestida em atoalhado Bordeaux com castiçal de prata e copos de cristal no Restaurante A Lareira',
       altEn: 'Banquet table dressed in deep Bordeaux satin linen with silver candelabra and crystal stemware at Restaurante A Lareira',
       pt: 'Bordeaux Clássico — toalha acetinada em tom vinho profundo, castiçais de prata, velas e marcadores de mesa para jantares de gala e casamentos de outono ou inverno.',
       en: 'Classic Bordeaux — deep wine satin tablecloth with silver candelabra, tealights, and crisp white napkins for gala dinners and autumn or winter weddings.'
     },
     dourado: {
-      img: 'assets/photos/atoalhado-dourado.webp',
+      img: 'assets/photos/atoalhado-dourado.webp?v=2',
       altPt: 'Mesa de cerimónia em atoalhado Dourado com campânulas de prata e lírios brancos no Restaurante A Lareira',
       altEn: 'Ceremony table in golden linen with gleaming silver cloches and white lilies at Restaurante A Lareira',
       pt: 'Dourado Solene — toalha dourada drapeada com campânulas de serviço em prata e arranjo alto de lírios brancos, ideal para casamentos e bodas.',
       en: 'Ceremonial Gold — warm draped gold linen with silver service cloches and tall white lily arrangements, tailored for weddings and anniversaries.'
     },
     preto: {
-      img: 'assets/photos/atoalhado-preto.webp',
+      img: 'assets/photos/atoalhado-preto.webp?v=2',
       altPt: 'Mesa de noite em atoalhado Preto Gala com brocado subtil e lírios brancos no Restaurante A Lareira',
       altEn: 'Evening table in Black Gala damask linen with white lilies at Restaurante A Lareira',
       pt: 'Preto Gala — brocado escuro de alto contraste com guardanapos brancos em dobra vertical e cristal, pensado para jantares noturnos e Réveillon.',
       en: 'Black Gala — subtle dark damask paired with tall folded white napkins and crystal stemware, suited to evening banquets and New Year’s Eve.'
     },
     bege: {
-      img: 'assets/photos/atoalhado-bege.webp',
+      img: 'assets/photos/atoalhado-bege.webp?v=2',
       altPt: 'Mesa luminosa em atoalhado Bege Champanhe com candelabro alto e orquídeas no Restaurante A Lareira',
       altEn: 'Sunlit table in Champagne Beige linen with tall candelabra and orchids at Restaurante A Lareira',
       pt: 'Bege Champanhe — tom marfim acolhedor com candelabro central, orquídeas delicadas e campânulas em prata para baptizados e casamentos diurnos.',
