@@ -1137,11 +1137,17 @@ img {
 .inquiry-panel {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  gap: clamp(2rem, 4vw, 4rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(1.75rem, 4vw, 4rem);
   border: 1px solid rgba(222, 192, 132, 0.68);
-  padding: clamp(1.75rem, 3.5vw, 3rem);
+  padding: clamp(1.25rem, 3.5vw, 3rem);
   background-color: rgba(72, 10, 40, 0.42);
+  overflow: hidden;
+}
+
+.inquiry-intro {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .inquiry-lead {
@@ -1165,6 +1171,8 @@ img {
   padding: 0.75rem 1rem;
   border: 1px solid rgba(212, 180, 123, 0.45);
   background-color: rgba(94, 14, 53, 0.55);
+  min-width: 0;
+  max-width: 100%;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
@@ -1182,10 +1190,11 @@ img {
 
 .direct-val {
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: clamp(1.05rem, 4.4vw, 1.25rem);
   font-weight: 500;
   color: #ffffff;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 }
 
 .inquiry-note {
@@ -1198,11 +1207,13 @@ img {
 .inquiry-form {
   background-color: var(--surface);
   color: var(--ink);
-  padding: clamp(1.4rem, 2.6vw, 2.2rem);
+  padding: clamp(1.15rem, 2.6vw, 2.2rem);
   border: 1px solid var(--gilt);
   display: flex;
   flex-direction: column;
   gap: 1.05rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .form-grid-two {
@@ -1215,6 +1226,8 @@ img {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .form-row label {
@@ -1226,8 +1239,11 @@ img {
 .form-row input,
 .form-row select,
 .form-row textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   font-family: var(--font-body);
-  font-size: 0.96rem;
+  font-size: 1rem;
   padding: 0.62rem 0.8rem;
   border: 1px solid var(--gilt-hairline);
   background-color: #ffffff;
@@ -1611,7 +1627,7 @@ img {
   .garden-grid,
   .inquiry-panel,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .course-col--ruled {
@@ -1628,14 +1644,28 @@ img {
 }
 
 @media (max-width: 560px) {
+  .estate-section {
+    padding: 2.5rem 0.95rem;
+  }
+
+  .inquiry-panel {
+    padding: 1.35rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .inquiry-form {
+    padding: 1.1rem 0.95rem;
+  }
+
   .form-grid-two,
   .mosaic-pair,
   .heritage-facts,
   .swatch-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .cartouche-actions {
+  .cartouche-actions,
+  .btn-submit {
     width: 100%;
   }
 
